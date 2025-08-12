@@ -1,0 +1,808 @@
+*{
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* border: border-box;
+     */
+    
+    
+}
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.nav-logo{
+    height: 50px;
+    width: 140px;
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover{
+    border: 2px solid white;
+}
+.logo{
+    background-image: url(amazon_logo.png);
+    background-size: cover;
+    height: 60px;
+  
+    position: relative;
+    bottom: 5px;
+    width: 100%;
+}
+/* box2*/
+.add-first{
+    color: #cccc;
+    margin-left: 14px;
+   font-size: 15px;
+   font-weight: 400;
+
+}
+.add-second{
+    color:#ffff;
+    font-size: 1em;
+    margin-left: 2px;
+}
+
+.add-icon{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color:white;
+}
+p{
+    margin-left: 5px;
+}
+/* Box3 */
+.nav-search{
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    width: 1100px;
+    background-color: pink;
+}
+.nav-search:hover{
+    border: 4px solid #dca256;
+}
+
+.search-icon{
+    background-color: #e9ab5a;
+    height: 40px;
+    width: 50px;
+    color: #0f1111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+.search-select {
+    background-color: #f3f3f3;
+    color: #0f1111;
+    width: 60px;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+    text-align: center;
+    
+}
+.search-input:hover{
+    border: none;
+
+}
+.search-input{
+    width:100% ;
+    color: black;
+    font-size: 1rem;
+    border:none;
+}
+/* box3 */
+.lan-icon{
+    width: 75px;
+    color: white;
+    display: flex;
+    align-items: center;
+    font-size: large;
+    color:white;
+}
+.nav-sign{
+    color: white;
+    font-size: small;
+}
+.nav-detail{
+    font-size: large;
+}
+.nav-order{
+    color: white;
+    font-size: small;
+}
+.nav-cart {
+    color: white;
+    font-size: 1em;
+    font-weight: 600;
+}
+.nav-cart i {
+    font-size: 35px;
+}
+/* panal */
+.panal{
+    height: 40px;
+    width: 100%;
+    color: white;
+    background-color: #222f3d;
+    display: flex;
+    align-items: center;
+    font-size: 19px;
+}
+.panal-all{
+    /* display:flex;
+    align-items: center; */
+   justify-content: space-evenly;
+   margin: 10px;
+}
+.panal-ops{
+    display: flex;
+    align-items: center;
+   
+}
+.panal-ops p{
+    display: inline;
+    /* margin-left: 35px; */
+}
+/* Hero-section */
+.hero-section{
+    background-image: url(shot.jpg);
+    background-size: cover;
+    height: 390px;
+    width: 100%;
+   
+    display: flex;
+    border: 0;
+    
+}
+
+         /* shop-section */
+.box{
+    
+    background-color: white;
+    border: 5px solid transparent;
+    display: flex;
+    height: 500px;
+    width: 100%;
+    margin-top: 15px;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+
+}
+
+.shop1-section{
+    /* background-color: #e2e7e6; */
+    background-color:#e2e7e6;
+    
+    color: #000;
+    display: flex;
+    justify-content: space-evenly;
+    height: 540px;
+    width: 100%;
+   
+   
+    /* position: absolute;
+    top: 450px;
+     */
+    
+}
+.img-2{
+   margin-top: 1rem;
+   margin-bottom: 1rem;
+    height: 310px;
+    background-size: cover;
+    padding: 20px 0px 15px 0px;
+}
+.box2-control {
+    margin-left: 1rem;
+    margin-right:1rem;
+    
+}
+
+
+    
+ .b1-1 ,.b2-1, .b3-1,.b4-1,.ib2{
+    display: flex;
+    background-size: cover;
+    width: 430px;
+    height: 310px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-content:center;
+   
+     padding: 15px 0px 12px; 
+   
+    
+    
+}
+.imb1-1{
+    background-image: url(b1.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+
+    
+ }
+
+.imb1-2{
+    background-image: url(b1-2.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+ }
+.imb1-3{
+    background-image: url(b1-3.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+    
+ }
+.imb1-4{
+    background-image: url(b1-4.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+ }
+.my-div h2,p{
+    margin-left: 23px;
+    margin-right: 10px;
+}
+.my-div p1{
+    font-size: small;
+
+}
+         /* box-2 */
+         .imb2-1{
+            background-image: url(b2-1.jpg);
+            background-size: cover;
+            height: 150px;
+            width: 180px;
+           
+         }
+        
+        .imb2-2{
+            background-image: url(b2-2.jpg);
+            background-size: cover;
+            height: 150px;
+            width: 180px;
+            
+         }
+        .imb2-3{
+            background-image: url(b2-3.jpg);
+            background-size: cover;
+            height: 120px;
+            width: 180px;
+            
+            
+         }
+        .imb2-4{
+            background-image: url(b2-4.jpg);
+            background-size: cover;
+            height: 120px;
+            width: 180px;
+            
+         }
+        .my2-div h2,p{
+            margin-left: 20px;
+            margin-right: 10px;
+        }
+        .my2-div p1{
+            font-size: small;
+        
+        }
+                
+
+      /* box-3 */
+.imb3-1{
+    background-image: url(b3-1.jpg);
+    background-size: cover;
+    height: 150px;
+    width: 180px;
+   
+ }
+
+.imb3-2{
+    background-image: url(b3-2.jpg);
+    background-size: cover;
+    height: 150px;
+    width: 180px;
+    
+ }
+.imb3-3{
+    background-image: url(b3-3.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+    
+ }
+.imb3-4{
+    background-image: url(b3-4.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+ }
+.my3-div h2,p{
+    margin-left: 23px;
+    margin-right: 10px;
+}
+.my3-div p1{
+    font-size: small;
+
+}
+/* box4 */
+.imb4-1{
+    background-image: url(b4-1.jpg);
+    background-size: contain;
+    height: 157px;
+    width: 130px;
+   
+ }
+
+.imb4-2{
+    background-image: url(b4-2.jpg);
+    background-size: contain;
+    height: 132px;
+    width: 170px;
+    
+ }
+.imb4-3{
+    background-image: url(b4-3.jpg);
+    background-size: cover;
+    height: 157px;
+    width: 150px;
+    
+    
+ }
+.imb4-4{
+    background-image: url(b4-4.jpg);
+    background-size: contain;
+    height: 120px;
+    width: 150px;
+    
+ }
+.my4-div h2,p{
+    margin-left: 23px;
+    margin-right: 10px;
+}
+/* b4-1 */
+
+.b4-1{
+
+    display: flex;
+background-size: cover;
+width: 430px;
+height: 310px;
+justify-content: space-evenly;
+flex-wrap: wrap;
+align-content:center;
+
+ padding: 15px 0px 12px; 
+
+
+
+}
+.shop2-section{
+    
+    background-color:#e2e7e6;
+    color: #000;
+  /* border: none; */
+  /* margin:10px; */
+  /* padding: 0; */ 
+    display: flex;
+    position: relative; 
+    
+    
+   justify-content: space-evenly;
+    height: 550px;
+    width: 100%;
+    /* position: absolute;
+    bottom: 430px; */
+    padding: 15px 0px 12px; 
+
+
+    
+}
+
+.ib2-1{
+    background-image: url(2b1-1.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+
+    
+ }
+
+.ib2-2{
+    background-image: url(2b2-2.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+ }
+.ib2-3{
+    background-image: url(2b2-3.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+    
+ }
+.ib2-4{
+    background-image: url(2b2-4.jpg);
+    background-size: cover;
+    height: 120px;
+    width: 180px;
+    
+ }
+.my-div h2,p{
+    margin-left: 23px;
+    margin-right: 10px;
+}
+.my-div p1{
+    font-size: small;
+
+}
+.imbox2-4{
+    background-image: url(2box-4-mn-.jpg);
+    background-size: cover;
+    height: 350px;
+    width: 400px;
+    margin-bottom:5px ;
+}
+.BOX-4-MN{
+
+    margin: 20px;
+}
+.BOX-4-MN, .h2{
+    margin: 20px;
+}
+.imbox2-3{
+    background-image: url(img2-2.jpg);
+    background-size: cover;
+    height: 350px;
+    margin-bottom:5px ;
+    width: 400px;
+
+}
+.imbox2-2{
+    background-image: url(beauty.jpg);
+    background-size: cover;
+    height: 370px;
+    width: 400px;
+    margin-top: 5px;
+    margin-bottom:5px ;
+
+}
+.shop{
+    background-color:#e2e7e6;
+    color: #000;
+    /* display: flex;
+    justify-content: space-evenly; */
+    height:480px;
+    width: 100%;
+    padding: 15px 0px 12px; 
+    /* position: relative; */
+
+    
+   
+}
+
+.shopping{
+    background-color: white;
+    /* margin-top: 20px; */
+     height: 450px; 
+    width: 97% ; 
+    position: relative;
+    left: 30px;
+     right: 10px; 
+    bottom: 10px;
+
+    /* top:30px; */
+      padding: 15px 0px 12px;  
+    
+    /* margin:10px; */
+
+ }
+ .title{
+    height:15px;
+    width: 1000px;
+    /* margin: 10px; */
+    
+    position: relative;
+     left: 10px; 
+    right: 0px;
+    
+ }
+.title p{
+   
+    position: relative;
+    top:7px;
+    left: 0px;
+}
+.boxx{
+    background-color: white;
+    border: 5px solid transparent;
+    display: flex;
+     /* margin: 10px;  */
+   
+}
+ 
+
+ .shp{
+     display: flex;
+    justify-content: space-between; 
+   /* margin: 20px; */
+    width: 97%;
+    align-content:center;
+    margin: 10px;
+    color: black;
+    position: relative; 
+    
+
+    padding: 15px 0px 12px 12px; 
+} 
+ 
+.sp1{
+    
+    background-image: url(sp1.jpg);
+    background-size: cover;
+    margin-right: 10px;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp2{
+    background-image: url(sp2.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp3{
+    background-image: url(sp3.jpg);
+    margin-right: 10px; 
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp4{
+    background-image: url(sp4.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp5{
+    background-image: url(sp5.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp6{
+    background-image: url(sp6.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+}
+/* .box1{
+    margin: 0;
+    padding: 0;
+    border: 0;
+} */
+
+
+/* sp2 */
+.sp2-1{
+    
+    background-image: url(sp2-1.jpg);
+    background-size: cover;
+    margin-right: 10px;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp2-2{
+    background-image: url(sp2-2.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp2-3{
+    background-image: url(sp2-3.jpg);
+    margin-right: 10px; 
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp2-4{
+    background-image: url(sp2-4.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp2-5{
+    background-image: url(sp2-5.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+   
+}
+.sp2-6{
+    background-image: url(sp2-6.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+}
+.sp2-7{
+    background-image: url(sp2-7.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+}
+.sp2-8{
+    background-image: url(sp2-8.jpg);
+    margin-right: 10px;
+    margin-left: 10px;
+    background-size: cover;
+    height: 350px;
+    width: 300px;
+}
+
+/* footer */
+.foot-panal1{
+    height: 80px;
+    width: 100%;
+    background-color: #374753;
+    color:#ffff;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 1rem;
+}
+.foot-panal2{
+    height: 550px;
+    width: 100%;
+    background-color: #222f3d;
+    color: #ffff;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 80px;
+}
+ul p{
+    font-size:20px;
+    font-weight: 200px;
+    margin-bottom: 20px;
+    margin-left: 0px;
+}
+ul a{
+    display: block;
+    font-weight: 100px;
+    color: #dddd;
+    margin-top: 15px;
+
+}
+.foot-panal3{
+    background-color: #222f3d;
+    color: white;
+   
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 0.2px solid #bfbed9dd;
+    
+}
+.logo-ft{
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height: 70px;
+    width: 120px;
+}
+.lang,.conty{
+    background-color: #222f3d;
+    color: white;
+    height: 50px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+   border-radius: 5px;
+   margin: 5px;
+
+} 
+.lang{
+    margin-left: 150px;
+    width: 150px;
+}
+.foot-panal4{
+    height: 200px;
+    width: 100%;
+    background-color: #131A22;
+    color: white;
+    display: flex;
+    font-size: small;
+    justify-content:center; 
+    align-items: center;
+    align-content: center;
+    flex-wrap:wrap;
+ 
+}
+.service-description{
+    color: #cccc;
+    font-size: 0.8rem;
+
+}
+.service{
+    height: 70px;
+    width: 20%;    
+}
+.mar{
+    margin-left: 100px;
+}
+.foot-panal5{
+    height: 150px;
+    width: 100%;
+    background-color: #131A22;
+    align-content: center;
+    /* display: flex;
+    justify-content: center; */
+    align-items: center;
+    color: white;
+    font-size: 0.9rem;
+}
+.ft-first{
+    display: flex;
+    justify-content: center;
+}
+.foot-panal5 a{
+    margin: 10px;
+}
+.foot-panal5 p{
+    /* align-items: center;
+    align-content: center; */
+    display: flex;
+   justify-content: center;
+}
